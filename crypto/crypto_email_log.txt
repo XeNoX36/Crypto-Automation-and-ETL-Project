@@ -1,0 +1,6 @@
+2025-10-25 04:24:53,078 - INFO - Data saved as crypto_data_20251025.csv
+2025-10-25 04:24:55,148 - ERROR - Error occurred: name 'InstalledAppFlow' is not defined
+2025-10-25 04:46:29,452 - INFO - Data saved as crypto_data_20251025.csv
+2025-10-25 04:46:29,619 - ERROR - Error occurred: name 'InstalledAppFlow' is not defined
+2025-10-25 04:46:30,428 - INFO - Data saved as crypto_data_20251025.csv
+2025-10-25 04:46:30,585 - ERROR - Error occurred: name 'InstalledAppFlow' is not defined
